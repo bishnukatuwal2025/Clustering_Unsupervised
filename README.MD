@@ -1,5 +1,5 @@
 # Mall Customer Segmentation using KMeans Clustering
-
+http://localhost:8501/
 ## Project Overview
 This project modularizes a Jupyter Notebook solution for Mall Customer Segmentation into a clean VS Code project. The original notebook used KMeans clustering to identify customer groups based on customer attributes.
 
